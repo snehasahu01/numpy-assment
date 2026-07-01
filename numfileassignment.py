@@ -219,3 +219,65 @@
 # array2 = [40,50,60]
 # horizontal = np.hstack((array1,array2))
 # print(horizontal)
+
+#assignment 5
+#question 1
+# import numpy as np
+# array = np.array([10,20,30,40,50])
+# print(array.shape)
+# print(array.ndim)
+# print(array.size)
+# print(array.dtype)
+
+#question 2
+# import numpy as np
+# array = np.array([[1,2,3],[4,5,6],[7,8,9]])
+# print(array.shape)
+
+#question 3
+# import numpy as np
+# array = np.array([10,20,30,40,50])
+# print(array[[0,2,4]])
+
+#question 4
+# import numpy as np
+# array = np.array([10,20,30,40,50,60])
+# print(array[2:6])
+
+#question 5
+# import numpy as np
+# array = np.array([[10,20,30],[40,50,60],[70,80,90]])
+# print(array[[0,1,2],[0,1,2]])
+
+#question 6
+# import numpy as np
+# array = np.array([12,56,14,2,67,87,74])
+# print(array[array > 15])
+
+#question 7
+# import numpy as np
+# array = np.array([10,20,30,40,50])
+# print(array + 10)
+
+#question 8
+# import numpy as np
+# a = np.array([[1,2,3],[4,5,6],[7,8,9]])
+# b = np.array([[12,34,21],[45,67,89],[23,56,78]])
+# print(f'sum : {a+b}')
+# print(f'mean : {np.mean(a+b)}')
+# print(f'max : {np.max(a+b)}')
+# print(f'min :{np.min(a+b)}')
+
+# question 9
+# import numpy as np 
+# a = np.array([[34,75,86],[34,83,95],[42,10,20]])
+# print(np.sort(a,axis=0))
+# print(np.sort(a,axis=1))
+
+#question 10
+# import numpy as np
+# a = np.array([10,20,30,40,50])
+# b = np.array([1,2,3,4,5])
+# print(np.concatenate([a,b]))
+# print(np.vstack([a,b]))
+

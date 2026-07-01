@@ -101,3 +101,64 @@
 # #axis=1 -> rowa
 # print(f"sum of columns: {np.sum(data,axis=0)}")
 # print(f"sum of rows: {np.sum(data,axis=1)}")
+
+#file 4
+#question 1
+# import numpy as np
+# matrix = np.arange(1,13).reshape(4,3)
+# # matrix[[row0,col1]],[[row1,col2]]
+# matrix [[0,1],[1,2]]
+
+#question 2
+# matrix = np.arange(1,13).reshape(4,3)
+# # matrix[[row0,col1]],[[row1,col2]]
+# # matrix [[0,1],[1,2]]
+# print(matrix)
+# matrix [[1,2],[0,2]]
+
+#question 3
+# arr = np.array([5,7,11,18,30])
+# # we will get the indices only which are greate than 10
+# np.where(arr > 10)
+# #array mai jaha bhi 10 se choti values aa rahi ha waha 0 
+# print(np.where(arr > 10 ,arr,0))
+
+# question 4
+# arr2 = np.array([23,25,30,50,100,75,80])
+# #replace the value with o which are less than 55
+# print(np.where(arr2 < 55,0,arr2))
+
+# question 5
+#Aam zindagi
+# array = np.array([2,10,56,1,54])
+# print(np.sort(array))
+
+#question 6
+#a = np.array([1,2,3])
+# b = np.array([4,5,6])
+# np.concatenate([a,b])
+
+#question 7
+# matrix sort
+# matrix = np.array([[4,3,12],[14,10,15]])
+# #1 row wise sort (axis=1)
+# np.sort(matrix,axis=1)
+# #2 column wise sort (axis=0)
+# np.sort(matrix,axis=0)
+# #3 sort complete matrix
+# np.sort((matrix))
+
+#question 8
+# a = np.array([[1,2],[4,5]])
+# b = np.array([[7,8],[10,11]])
+# #vertical stacking
+# np.vstack([a,b])
+# #horizontal stacking
+
+#question 9
+# a = np.array([[1,2],[4,5]])
+# b = np.array([[7,8],[10,11]])
+# #vertical stacking
+# np.vstack([a,b])
+# #horizontal stacking
+# np.hstack([a,b])
